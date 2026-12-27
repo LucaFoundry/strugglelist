@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title><span lang="zh">技术支持</span><span lang="en">Support</span> - 痛苦清单</title>
+ <style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body {
+ font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+ background: #1c1c1e;
+ color: #f5f5f7;
+ line-height: 1.8;
+ padding: 40px 20px;
+ }
+ .container { max-width: 680px; margin: 0 auto; }
+ h1 { font-size: 28px; color: #fff; margin-bottom: 8px; }
+ .subtitle { color: #98989d; font-size: 14px; margin-bottom: 40px; }
+ h2 { font-size: 18px; color: #ff9f0a; margin-top: 32px; margin-bottom: 12px; }
+ p { color: #d1d1d6; font-size: 15px; margin-bottom: 12px; }
+ a { color: #ff9f0a; text-decoration: none; }
+ .footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #38383a; font-size: 13px; color: #636366; }
+ .lang-toggle { margin-bottom: 40px; }
+ .lang-btn { background: none; border: none; color: #636366; font-size: 13px; cursor: pointer; padding: 4px 8px; border-radius: 4px; transition: color 0.2s; }
+ .lang-btn:hover { color: #ff9f0a; }
+ .lang-btn.active { color: #ff9f0a; }
+ [lang="en"] { display: none; }
+ body.en [lang="zh"] { display: none; }
+ body.en [lang="en"] { display: block; }
+ </style>
+</head>
+<body>
+ <div class="container">
+ <div class="lang-toggle">
+ <button class="lang-btn" onclick="setLang('zh')">中文</button>
+ <span style="color:#38383a">|</span>
+ <button class="lang-btn" onclick="setLang('en')">EN</button>
+ </div>
+ <h1><span lang="zh">技术支持</span><span lang="en">Support</span></h1>
+ <p class="subtitle"><span lang="zh">痛苦清单 · 使用帮助</span><span lang="en">Struggle List · Help & FAQ</span></p>
+
+ <h2><span lang="zh">📋 如何创建记录</span><span lang="en">📋 How to Create a Record</span></h2>
+ <p><span lang="zh">首页右上角点 <strong>+</strong>，进入新建页面。写下痛点，添上行动（可选），加上标签（可选），点右上角"保存"即可。痛点一旦创建不可修改。</span><span lang="en">Tap <strong>+</strong> on the top right of the home screen to create a new record. Write your struggle, add an action (optional) and a tag (optional), then tap "Save" on the top right. The struggle itself cannot be edited once created.</span></p>
+
+ <h2><span lang="zh">✏️ 如何编辑记录</span><span lang="en">✏️ How to Edit a Record</span></h2>
+ <p><span lang="zh">在首页列表中点击任意一条记录，进入详情页。点击右上角"编辑"，可修改行动和备注。痛点本身不可修改。</span><span lang="en">Tap any record on the home screen to open its detail page. Tap "Edit" on the top right to modify the action and notes. The struggle text itself cannot be changed.</span></p>
+
+ <h2><span lang="zh">🚩 如何标记重要</span><span lang="en">🚩 How to Mark as Important</span></h2>
+ <p><span lang="zh">在首页列表中，点击记录右侧的小红旗图标即可将其标记为重要。标记后在列表中会优先显示，方便你重点关注。</span><span lang="en">Tap the small red flag icon on the right side of any record to mark it as important. Important records are shown at the top of the list.</span></p>
+
+ <h2><span lang="zh">🗑️ 如何删除记录</span><span lang="en">🗑️ How to Delete a Record</span></h2>
+ <p><span lang="zh">在首页列表，将记录向左滑动，点击红色的"删除"按钮。</span><span lang="en">Swipe left on any record in the list and tap the red "Delete" button.</span></p>
+
+ <h2><span lang="zh">✅ 如何了断记录</span><span lang="en">✅ How to Resolve a Record</span></h2>
+ <p><span lang="zh">在记录详情页，点击底部的"了断"按钮。确认后该记录标记为已了断，可在"已了断"标签页中查看。</span><span lang="en">On the record detail page, tap the "Resolve" button at the bottom. After confirmation, the record is marked as resolved and can be viewed in the "Resolved" tab.</span></p>
+
+ <h2><span lang="zh">🏅 段位是什么</span><span lang="en">🏅 What Are Ranks?</span></h2>
+ <p><span lang="zh">每了断一条记录，段位就会提升。从低到高：青铜 → 白银 → 黄金 → 白金 → 钻石 → 王者。首页可看到当前段位和进度。</span><span lang="en">Each resolved record increases your rank. From lowest to highest: Bronze → Silver → Gold → Platinum → Diamond → Champion. Your current rank and progress are shown on the home screen.</span></p>
+
+ <h2><span lang="zh">⏰ 如何设置提醒</span><span lang="en">⏰ How to Set Reminders</span></h2>
+ <p><span lang="zh">进入详情页，点击"添加提醒"，可设一次性、每天、每周、每月提醒。</span><span lang="en">Open the detail page, tap "Add Reminder" to set a one-time, daily, weekly, or monthly reminder.</span></p>
+
+ <h2><span lang="zh">📤 如何分享</span><span lang="en">📤 How to Share</span></h2>
+ <p><span lang="zh">在"我的"页面可分享整个了断历程，包含总了断数、段位、累计天数等汇总数据。</span><span lang="en">Share your entire journey from the "Me" tab, including total resolved count, rank, and days tracked.</span></p>
+ <p><span lang="zh">在单条记录详情页或已了断页面，可单独分享某一条痛点从创建到了断的完整经过。</span><span lang="en">From a record detail or the Resolved tab, you can share an individual record's full journey from creation to resolution.</span></p>
+ <p><span lang="zh">分享以卡片图片形式生成，可直接发送到微信、朋友圈或保存到相册。</span><span lang="en">Shares are generated as card images, ready to send via WeChat, Moments, or save to your photo library.</span></p>
+
+ <h2><span lang="zh">🔒 数据安全与隐私</span><span lang="en">🔒 Data Security & Privacy</span></h2>
+ <p><span lang="zh">所有数据仅存储在本地和 iCloud。不注册账号、不收集个人信息、不含任何追踪或分析工具。</span><span lang="en">All data is stored locally and in iCloud only. No account required, no personal data collected, no tracking or analytics.</span></p>
+
+ <h2><span lang="zh">🔄 数据会丢失吗</span><span lang="en">🔄 Will My Data Be Lost?</span></h2>
+ <p><span lang="zh">建议开启 iCloud 同步（设置 → Apple ID → iCloud → 显示全部 → 痛苦清单 → 开启）。更换手机后数据会自动恢复。卸载 App 会删除本地数据，已同步到 iCloud 的不受影响。</span><span lang="en">We recommend enabling iCloud sync (Settings → Apple ID → iCloud → Show All → Struggle List → On). After changing phones, data restores automatically. Uninstalling removes local data; data synced to iCloud is unaffected.</span></p>
+
+ <h2><span lang="zh">💎 免费版和 Pro 版的区别</span><span lang="en">💎 Free vs. Pro</span></h2>
+ <p><span lang="zh">免费版最多记录 5 条。Pro 版不限制数量，一次购买永久使用。App 内个人页面点击"升级 Pro"即可。</span><span lang="en">The free version supports up to 5 records. Pro is unlimited and a one-time purchase. Tap "Upgrade to Pro" in the "Me" tab.</span></p>
+
+ <h2><span lang="zh">📧 联系我们</span><span lang="en">📧 Contact Us</span></h2>
+ <p><span lang="zh">如需帮助或有功能建议，欢迎联系：</span><span lang="en">For help or feature suggestions, feel free to reach out:</span></p>
+ <p><a href="#" id="contact-email" onclick="window.location.href=this.dataset.href;return false;"><span lang="zh">painlist@outlook.com</span><span lang="en">strugglelist@outlook.com</span></a></p>
+
+ <div class="footer">
+ <p><span lang="zh">© 2026 痛苦清单。保留所有权利。</span><span lang="en">© 2026 Struggle List. All rights reserved.</span></p>
+ </div>
+ </div>
+ <script>
+ function getLang() {
+ var m = location.search.match(/lang=(\w+)/);
+ if (m) return m[1];
+ if (localStorage.getItem('painlist-lang')) return localStorage.getItem('painlist-lang');
+ return navigator.language.startsWith('zh') ? 'zh' : 'en';
+ }
+ function setLang(lang) {
+ localStorage.setItem('painlist-lang', lang);
+ document.body.className = lang === 'en' ? 'en' : '';
+ updateButtons(lang);
+ }
+ function updateButtons(lang) {
+ document.querySelectorAll('.lang-btn').forEach(function(b) {
+ b.classList.toggle('active', b.textContent.trim() === (lang === 'en' ? 'EN' : '中文'));
+ });
+ }
+ var cur = getLang();
+ document.body.className = cur === 'en' ? 'en' : '';
+ updateButtons(cur);
+ document.getElementById('contact-email').dataset.href = cur === 'en' ? 'mailto:strugglelist@outlook.com' : 'mailto:painlist@outlook.com';
+ </script>
+</body>
+</html>
