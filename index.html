@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>痛苦清单</title>
+ <style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body {
+ font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+ background: #1c1c1e;
+ color: #f5f5f7;
+ min-height: 100vh;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding: 40px 20px;
+ }
+ .card {
+ text-align: center;
+ max-width: 400px;
+ }
+ h1 { font-size: 24px; color: #fff; margin-bottom: 8px; }
+ .sub { color: #98989d; font-size: 14px; margin-bottom: 36px; }
+ .links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px; }
+ a {
+ display: inline-block;
+ color: #ff9f0a;
+ text-decoration: none;
+ font-size: 16px;
+ border: 1px solid #ff9f0a;
+ border-radius: 8px;
+ padding: 10px 24px;
+ transition: background 0.2s;
+ }
+ a:hover { background: rgba(255,159,10,0.12); }
+ .lang-toggle { margin-top: 32px; }
+ .lang-btn {
+ background: none;
+ border: none;
+ color: #636366;
+ font-size: 13px;
+ cursor: pointer;
+ padding: 4px 8px;
+ border-radius: 4px;
+ transition: color 0.2s;
+ }
+ .lang-btn:hover { color: #ff9f0a; }
+ .lang-btn.active { color: #ff9f0a; }
+ [lang="en"] { display: none; }
+ body.en [lang="zh"] { display: none; }
+ body.en [lang="en"] { display: inline; }
+ </style>
+</head>
+<body>
+ <div class="card">
+ <h1><span lang="zh">痛苦清单</span><span lang="en">Struggle List</span></h1>
+ <p class="sub"><span lang="zh">写下烦恼，然后了断它</span><span lang="en">Write down your struggles. Then solve them.</span></p>
+ <div class="links">
+ <a href="support.html"><span lang="zh">技术支持</span><span lang="en">Support</span></a>
+ <a href="privacy.html"><span lang="zh">隐私政策</span><span lang="en">Privacy Policy</span></a>
+ </div>
+ <div class="lang-toggle">
+ <button class="lang-btn" onclick="setLang('zh')">中文</button>
+ <span style="color:#38383a">|</span>
+ <button class="lang-btn" onclick="setLang('en')">EN</button>
+ </div>
+ </div>
+ <script>
+ function getLang() {
+ var m = location.search.match(/lang=(\w+)/);
+ if (m) return m[1];
+ if (localStorage.getItem('painlist-lang')) return localStorage.getItem('painlist-lang');
+ return navigator.language.startsWith('zh') ? 'zh' : 'en';
+ }
+ function setLang(lang) {
+ localStorage.setItem('painlist-lang', lang);
+ document.body.className = lang === 'en' ? 'en' : '';
+ updateButtons(lang);
+ }
+ function updateButtons(lang) {
+ document.querySelectorAll('.lang-btn').forEach(function(b) {
+ b.classList.toggle('active', b.textContent.trim() === (lang === 'en' ? 'EN' : '中文'));
+ });
+ }
+ var cur = getLang();
+ document.body.className = cur === 'en' ? 'en' : '';
+ updateButtons(cur);
+ </script>
+</body>
+</html>
